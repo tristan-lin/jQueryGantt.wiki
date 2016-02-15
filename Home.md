@@ -10,4 +10,4 @@
 1.  カテゴリーの対応
 1.  UI改修
 1.  Critical Pathについて
-1.  実装方法：JSとCSSリスト
+1.  [実装方法](https://github.com/tristan-lin/jQueryGantt/wiki/%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)：JSとCSSリスト
